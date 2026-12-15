@@ -36669,8 +36669,8 @@
           "stars": 4470
         },
         "alibaba/DataX": {
-          "forks": 5658,
-          "pushed_at": "2026-12-15T05:32:48Z",
+          "forks": 5659,
+          "pushed_at": "2026-12-15T11:10:46Z",
           "stars": 17420
         },
         "alibaba/GraphScope": {
@@ -36685,18 +36685,18 @@
         },
         "alibaba/MNN": {
           "forks": 2573,
-          "pushed_at": "2026-12-14T07:31:59Z",
-          "stars": 16783
+          "pushed_at": "2026-12-15T06:32:36Z",
+          "stars": 16785
         },
         "alibaba/MongoShake": {
           "forks": 471,
-          "pushed_at": "2026-12-14T03:26:22Z",
+          "pushed_at": "2026-12-15T06:40:45Z",
           "stars": 1828
         },
         "alibaba/PhotonLibOS": {
           "forks": 185,
           "pushed_at": "2026-12-15T05:58:55Z",
-          "stars": 1257
+          "stars": 1258
         },
         "alibaba/QLExpress": {
           "forks": 1211,
@@ -36705,7 +36705,7 @@
         },
         "alibaba/ROCK": {
           "forks": 87,
-          "pushed_at": "2026-12-15T01:14:32Z",
+          "pushed_at": "2026-12-15T11:45:02Z",
           "stars": 503
         },
         "alibaba/SmartResume": {
@@ -36726,7 +36726,7 @@
         "alibaba/UnifiedModel": {
           "forks": 73,
           "pushed_at": "2026-11-25T23:05:15Z",
-          "stars": 484
+          "stars": 485
         },
         "alibaba/aacr-bench": {
           "forks": 37,
@@ -36736,12 +36736,12 @@
         "alibaba/arthas": {
           "forks": 7643,
           "pushed_at": "2026-12-14T09:01:53Z",
-          "stars": 37651
+          "stars": 37650
         },
         "alibaba/async_simple": {
           "forks": 318,
           "pushed_at": "2026-11-03T01:28:58Z",
-          "stars": 2217
+          "stars": 2218
         },
         "alibaba/canal": {
           "forks": 7608,
@@ -36755,13 +36755,18 @@
         },
         "alibaba/compileflow": {
           "forks": 295,
-          "pushed_at": "2026-12-15T04:19:42Z",
-          "stars": 1997
+          "pushed_at": "2026-12-15T06:28:41Z",
+          "stars": 1996
         },
         "alibaba/fastjson2": {
           "forks": 642,
           "pushed_at": "2026-11-15T10:38:28Z",
           "stars": 4440
+        },
+        "alibaba/havenask": {
+          "forks": 354,
+          "pushed_at": "2026-12-15T06:55:17Z",
+          "stars": 1852
         },
         "alibaba/hooks": {
           "forks": 2750,
@@ -36785,7 +36790,7 @@
         },
         "alibaba/loongcollector": {
           "forks": 463,
-          "pushed_at": "2026-12-15T01:33:17Z",
+          "pushed_at": "2026-12-15T11:50:52Z",
           "stars": 2225
         },
         "alibaba/loongsuite-go": {
@@ -36794,29 +36799,29 @@
           "stars": 911
         },
         "alibaba/loongsuite-pilot": {
-          "forks": 70,
-          "pushed_at": "2026-12-15T06:16:10Z",
+          "forks": 71,
+          "pushed_at": "2026-12-15T12:21:07Z",
           "stars": 287
         },
         "alibaba/lumenx": {
           "forks": 356,
           "pushed_at": "2026-12-07T02:29:05Z",
-          "stars": 1554
+          "stars": 1555
         },
         "alibaba/nacos": {
           "forks": 13282,
           "pushed_at": "2026-12-14T07:02:20Z",
-          "stars": 33575
+          "stars": 33577
         },
         "alibaba/open-code-review": {
-          "forks": 4704,
-          "pushed_at": "2026-12-15T03:56:00Z",
-          "stars": 59424
+          "forks": 4705,
+          "pushed_at": "2026-12-15T12:09:35Z",
+          "stars": 59441
         },
         "alibaba/page-agent": {
           "forks": 2639,
           "pushed_at": "2026-12-14T20:07:19Z",
-          "stars": 29797
+          "stars": 29791
         },
         "alibaba/pipcook": {
           "forks": 214,
@@ -36836,21 +36841,21 @@
         "alibaba/skill-up": {
           "forks": 136,
           "pushed_at": "2026-12-15T03:37:08Z",
-          "stars": 1568
+          "stars": 1573
         },
         "alibaba/spring-ai-alibaba": {
-          "forks": 2499,
-          "pushed_at": "2026-12-15T02:09:54Z",
-          "stars": 11252
+          "forks": 2501,
+          "pushed_at": "2026-12-15T10:33:11Z",
+          "stars": 11256
         },
         "alibaba/spring-cloud-alibaba": {
           "forks": 8450,
           "pushed_at": "2026-12-02T03:10:03Z",
-          "stars": 29148
+          "stars": 29147
         },
         "alibaba/tair-kvcache": {
           "forks": 74,
-          "pushed_at": "2026-12-15T06:09:54Z",
+          "pushed_at": "2026-12-15T11:55:23Z",
           "stars": 296
         },
         "alibaba/tengine": {
@@ -36865,17 +36870,17 @@
         },
         "alibaba/xquic": {
           "forks": 413,
-          "pushed_at": "2026-12-15T06:07:16Z",
+          "pushed_at": "2026-12-15T12:18:24Z",
           "stars": 1940
         },
         "alibaba/yalantinglibs": {
-          "forks": 338,
-          "pushed_at": "2026-12-09T11:30:50Z",
-          "stars": 2196
+          "forks": 339,
+          "pushed_at": "2026-12-15T10:43:33Z",
+          "stars": 2197
         },
         "alibaba/zvec": {
           "forks": 1028,
-          "pushed_at": "2026-12-15T05:53:03Z",
+          "pushed_at": "2026-12-15T11:58:36Z",
           "stars": 16351
         }
       }

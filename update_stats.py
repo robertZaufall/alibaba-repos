@@ -559,6 +559,10 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "torcheasyrec": "ai-agents-ml",
         "unifiedmodel": "ai-agents-ml",
         "zvec": "ai-agents-ml",
+        # Evidence 2026-12-15: havenask (revived by a 2026-12-15 push) is
+        # Alibaba's large-scale distributed search engine (C++, no topics);
+        # generic "distributed" wording placed it in Cloud & Middleware.
+        "havenask": "data-databases-analytics",
         "alisql": "data-databases-analytics",
         "innodb-java-reader": "data-databases-analytics",
         "canal": "data-databases-analytics",
