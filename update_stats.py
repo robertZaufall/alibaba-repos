@@ -63,7 +63,7 @@ AUTO_KEYWORD_TERMS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("Mobile", ("mobile", "flutter", "android")),
     ("Networking", ("network", "quic", "http/3")),
     ("Observability", ("observability", "monitoring", "diagnostic")),
-    ("Security", ("security", "vulnerability", "fuzzing")),
+    ("Security", ("security", "vulnerability", "fuzzing", "sql injection")),
     ("Vision", ("computer vision", "video generation", "3d")),
     ("Audio", ("audio", "speech", "music")),
     ("Benchmark", ("benchmark", "evaluation")),
@@ -762,10 +762,16 @@ def detected_keywords(repo: dict[str, Any]) -> list[str]:
     haystack = f"{repo['name']} {repo['description']}".lower()
     found = []
     for label, aliases in AUTO_KEYWORD_TERMS:
+        # Evidence 2026-12-31: open-code-review lists "SQL injection" among the
+        # defects its rules detect. Treat that as a security signal, not as
+        # evidence that the repository is a database project.
+        subject = haystack
+        if label == "Database":
+            subject = re.sub(r"sql injection", " ", haystack)
         if label in SUBSTRING_KEYWORDS:
-            matched = any(alias in haystack for alias in aliases)
+            matched = any(alias in subject for alias in aliases)
         else:
-            matched = any(term_matches(haystack, alias) for alias in aliases)
+            matched = any(term_matches(subject, alias) for alias in aliases)
         if matched:
             found.append(label)
     return found
